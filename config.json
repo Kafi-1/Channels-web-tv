@@ -1,0 +1,15 @@
+{
+  "project": "KaFi Private Channels",
+  "playlistCount": 1,
+  "routes": {
+    "playlist": "/playlist.m3u",
+    "data": "/data.json",
+    "channel": "/live/{channel-id}.m3u8"
+  },
+  "allowedWebsiteOrigin": "https://live.kafi-tv.xyz.ci",
+  "storage": {
+    "provider": "Cloudflare KV",
+    "binding": "PRIVATE_DATA"
+  },
+  "status": "awaiting-real-private-playlist-and-channel-records"
+}
